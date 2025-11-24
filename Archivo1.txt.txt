@@ -1,1 +1,2 @@
-Primer documento de git y esta es su segunda modificacion
+Primer documento de git y esta es su segunda modificación
+Esta es la segunda modificación con la implementación de las ramas

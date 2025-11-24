@@ -1,1 +1,2 @@
-Segundo documento de git. con segunda modificacion
+Segundo documento de git. con segunda modificación
+Esta modificación se ha hecho en las ramas nuevas
