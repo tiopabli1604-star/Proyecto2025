@@ -1,2 +1,4 @@
 Primer documento de git y esta es su segunda modificación
 Esta es la segunda modificación con la implementación de las ramas
+
+obviamente este es codigo que yo voy haciendo por aqui
